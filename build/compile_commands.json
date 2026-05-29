@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/Armored_Core/Documents/Other/DynamicArray/build",
+  "command": "/usr/bin/clang++ -g -std=gnu++17 -o CMakeFiles/DynamicArray.dir/main.cpp.o -c /home/Armored_Core/Documents/Other/DynamicArray/main.cpp",
+  "file": "/home/Armored_Core/Documents/Other/DynamicArray/main.cpp",
+  "output": "/home/Armored_Core/Documents/Other/DynamicArray/build/CMakeFiles/DynamicArray.dir/main.cpp.o"
+}
+]
